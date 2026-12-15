@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="GAB-X CASINO — GAB-X GLOBAL gaming platform">
+  <title>GAB-X CASINO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-logo">G</span>
+      <span>
+        <strong>GAB-X</strong>
+        <small>CASINO</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#games">O‘yinlar</a>
+      <a href="#exchange">Exchange</a>
+      <a href="#support">Yordam</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="notificationBtn"
+        aria-label="Bildirishnomalar">◉</button>
+      <button class="profile-btn" id="profileBtn">Kirish</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">GAB-X GLOBAL CORPORATION</span>
+        <h1>ENTER THE<br><span>GAB-X WORLD</span></h1>
+        <p>
+          Professional gaming platform.
+          Yangi o‘yinlar, rekordlar va musobaqalar.
+        </p>
+        <a class="primary-btn" href="#games">O‘yinlarni ko‘rish</a>
+      </div>
+      <div class="hero-orb">
+        <div class="orb-ring"></div>
+        <div class="orb-core">G</div>
+      </div>
+    </section>
+
+    <section class="account-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR ACCOUNT</span>
+          <h2>Hisobingiz</h2>
+        </div>
+        <span class="status-dot">Platforma</span>
+      </div>
+
+      <div class="account-card">
+        <div class="account-top">
+          <span>GAB-X MEMBER</span>
+          <span id="userId">ID: ulanmagan</span>
+        </div>
+
+        <h3 id="userName">Mehmon foydalanuvchi</h3>
+        <p class="account-caption">Coin balanslari</p>
+
+        <div class="coin-grid">
+          <div class="coin-item">
+            <small>MINI COIN</small>
+            <strong id="miniBalance">—</strong>
+            <span>10 so‘m / birlik</span>
+          </div>
+          <div class="coin-item">
+            <small>COIN</small>
+            <strong id="coinBalance">—</strong>
+            <span>100 so‘m / birlik</span>
+          </div>
+          <div class="coin-item">
+            <small>BIG COIN</small>
+            <strong id="bigBalance">—</strong>
+            <span>10 000 so‘m / birlik</span>
+          </div>
+          <div class="coin-item">
+            <small>MEGA COIN</small>
+            <strong id="megaBalance">—</strong>
+            <span>100 000 so‘m / birlik</span>
+          </div>
+        </div>
+
+        <p class="account-note">
+          Balans G-Coin tizimi ulangandan keyin ko‘rsatiladi.
+        </p>
+      </div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">GAME CENTER</span>
+          <h2>O‘yinlar markazi</h2>
+        </div>
+        <span class="section-count">07 GAMES</span>
+      </div>
+
+      <div class="games-grid">
+
+        <article class="game-card">
+          <div class="game-art aviator-art">
+            <span>AVIATOR</span>
+            <div class="plane">✈</div>
+          </div>
+          <div class="game-info">
+            <h3>Aviator</h3>
+            <p>Parvoz va refleks sinovi</p>
+            <button onclick="openGame('aviator')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art chicken-art">
+            <span>CHICKEN ROAD</span>
+            <div class="game-symbol">CR</div>
+          </div>
+          <div class="game-info">
+            <h3>Chicken Road</h3>
+            <p>To‘siqlar va bosqichlar</p>
+            <button onclick="openGame('chicken')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art apple-art">
+            <span>APPLE OF FORTUNE</span>
+            <div class="game-symbol">A</div>
+          </div>
+          <div class="game-info">
+            <h3>Apple of Fortune</h3>
+            <p>Mantiqiy puzzle</p>
+            <button onclick="openGame('apple')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art roulette-art">
+            <span>ROULETTE</span>
+            <div class="game-symbol">R</div>
+          </div>
+          <div class="game-info">
+            <h3>Roulette</h3>
+            <p>Raqamli arcade</p>
+            <button onclick="openGame('roulette')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art blackjack-art">
+            <span>BLACKJACK</span>
+            <div class="game-symbol">21</div>
+          </div>
+          <div class="game-info">
+            <h3>Blackjack</h3>
+            <p>Karta strategiyasi</p>
+            <button onclick="openGame('blackjack')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art dice-art">
+            <span>DICE</span>
+            <div class="game-symbol">6</div>
+          </div>
+          <div class="game-info">
+            <h3>Dice</h3>
+            <p>Kubik arcade</p>
+            <button onclick="openGame('dice')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-art tournament-art">
+            <span>TOURNAMENT</span>
+            <div class="game-symbol">T</div>
+          </div>
+          <div class="game-info">
+            <h3>Tournament</h3>
+            <p>Reyting va musobaqalar</p>
+            <button onclick="openGame('tournament')">O‘yinni ochish</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="exchange-section" id="exchange">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">COIN ECONOMY</span>
+          <h2>Coin Exchange</h2>
+        </div>
+        <span class="fee-label">0% FEE</span>
+      </div>
+
+      <div class="exchange-card">
+        <p>GAB-X Coin darajalari</p>
+        <div class="exchange-row">
+          <span>Mini Coin</span><strong>10 so‘m</strong>
+        </div>
+        <div class="exchange-row">
+          <span>Coin</span><strong>100 so‘m</strong>
+        </div>
+        <div class="exchange-row">
+          <span>Big Coin</span><strong>10 000 so‘m</strong>
+        </div>
+        <div class="exchange-row">
+          <span>Mega Coin</span><strong>100 000 so‘m</strong>
+        </div>
+        <p class="account-note">
+          Exchange amallari G-Coin tizimiga ulanganidan keyin ishlaydi.
+        </p>
+      </div>
+    </section>
+
+    <section class="support-section" id="support">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">24/7 ASSISTANCE</span>
+          <h2>GAB-X Support</h2>
+        </div>
+        <span class="status-dot">Yordam</span>
+      </div>
+
+      <div class="support-card">
+        <div class="support-avatar">AI</div>
+        <div>
+          <h3>GAB-X AI Assistant</h3>
+          <p>Hisob, o‘yinlar va texnik yordam.</p>
+        </div>
+        <button onclick="openSupport()">Chatni ochish</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="brand footer-brand">
+      <span class="brand-logo">G</span>
+      <strong>GAB-X GLOBAL CORPORATION</strong>
+    </div>
+    <p>GAB-X CASINO · Gaming Platform</p>
+    <p>© 2026 GAB-X GLOBAL. All rights reserved.</p>
+  </footer>
+
+</div>
+
+<div class="modal" id="gameModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <span class="eyebrow">GAME CENTER</span>
+    <h2 id="modalTitle">O‘yin</h2>
+    <p id="modalDescription"></p>
+    <div id="gameContent"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script src="games.js"></script>
+<script src="support.js"></script>
+
+</body>
+</html>
